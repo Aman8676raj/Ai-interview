@@ -18,9 +18,7 @@ An AI-powered interview preparation platform that simulates real interviews usin
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Aishwary121/Ai-Interviewer.git
-   cd Ai-Interviewer
-   ```
+
 
 2. **Set up environment**
    ```bash
@@ -155,9 +153,7 @@ Edit `js/config.js` to set:
 
 This project is open source. Feel free to use and modify!
 
-## 👨‍💻 Author
 
-**Aishwary** - [GitHub Profile](https://github.com/Aishwary121)
 
 ## 🤝 Contributing
 
@@ -167,11 +163,6 @@ Contributions are welcome! Feel free to:
 3. Make your changes
 4. Submit a pull request
 
-## 📧 Contact
-
-For questions or feedback:
-- GitHub: [@Aishwary121](https://github.com/Aishwary121)
-- Repository: [AI-Interviewer](https://github.com/Aishwary121/Ai-Interviewer)
 
 ---
 
